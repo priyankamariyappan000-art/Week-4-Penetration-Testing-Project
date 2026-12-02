@@ -33,7 +33,8 @@ The project focuses on identifying and documenting web application security vuln
 
 The detailed Penetration Testing Report is available in this repository:
 
-**File:** `file:///C:/Users/LENOVO/Desktop/PRIYANKA%20PDF/Mediroza_Penetration_Testing_Report_Priyanka%20(1).pdf`
+[📄 View My Complete Cybersecurity Practical Report]
+(https://drive.google.com/drive/u/0/folders/1qbiJNO88KmBi4_K4EDug193GWYfr_31-)
 
 The report includes:
 - Executive Summary

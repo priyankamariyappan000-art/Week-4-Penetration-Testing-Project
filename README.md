@@ -34,7 +34,7 @@ The project focuses on identifying and documenting web application security vuln
 The detailed Penetration Testing Report is available in this repository:
 
 [📄 View My Complete Cybersecurity Practical Report]
-(https://drive.google.com/drive/u/0/folders/1qbiJNO88KmBi4_K4EDug193GWYfr_31-)
+(https://drive.google.com/file/d/1o-HYvK8K8bSGkT7RFxsLSl-eVibIiChH/view?usp=sharing)
 
 The report includes:
 - Executive Summary
